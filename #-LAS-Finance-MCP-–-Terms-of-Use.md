@@ -44,4 +44,4 @@ To the extent permitted by applicable law, Lisa Adams Savard Consulting is not r
 
 ## Contact
 
-Questions concerning LAS Finance MCP may be directed to Lisa Adams Savard Consulting through its designated business contact channels.
+Questions concerning LAS Finance MCP may be directed to Lisa Adams Savard Consulting through its designated business contact channel at Admin@consultinglas.com
