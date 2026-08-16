@@ -79,4 +79,4 @@ This Privacy Policy may be updated as the application, connected services, or ap
 
 ## Contact
 
-Questions regarding this Privacy Policy or LAS Finance MCP's handling of information may be directed to Lisa Adams Savard Consulting through its designated business contact channels.
+Questions regarding this Privacy Policy or LAS Finance MCP's handling of information may be directed to Lisa Adams Savard Consulting through its designated business contact channel at Admin@consultinglas.com
